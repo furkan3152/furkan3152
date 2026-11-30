@@ -22,6 +22,7 @@ the open-source infrastructure they depend on. I focus on the parts that move mo
 | [OpenSea SDK](https://github.com/ProjectOpenSea/opensea-sdk/pull/2043) | Reject failed transfers and WETH wrapping instead of resolving | Accepted, ships in the next patch release |
 | [OpenSea CLI](https://github.com/ProjectOpenSea/opensea-cli/pull/56) | Show the part of a multi-quantity offer a sale fills in the confirmation summary | Accepted, ships in the next patch release |
 | [OpenSea SDK](https://github.com/ProjectOpenSea/opensea-sdk/pull/2042) | Reject transactions that are mined but revert instead of reporting them as confirmed | Released in v14.5.0 (co-author) |
+| [Seaport.js](https://github.com/ProjectOpenSea/seaport-js/pull/1100) | Fill one collection offer with a different NFT per unit in a single batch | Merged in #1101 (co-author) |
 | [Seaport.js](https://github.com/ProjectOpenSea/seaport-js/pull/1089) | Check that an offerer can cover all of their orders in a batch | Merged |
 | [Seaport.js](https://github.com/ProjectOpenSea/seaport-js/pull/1069) | Respect `accountAddress` in `createBulkOrders` | Merged in #1069 (co-author) |
 | [Nansen CLI](https://github.com/nansen-ai/nansen-cli/pull/876) | Send the whole SPL balance on `--max` for scaled-UI Token-2022 mints | Merged |
