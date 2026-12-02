@@ -6,14 +6,14 @@ the open-source infrastructure they depend on. I focus on the parts that move mo
 ### Projects
 
 - **[Autumn](https://github.com/furkan3152/AUtumn)**: buys a little tokenized gold every day or week from a passkey wallet, through an agent whose limits are stored on chain. Live on Celo mainnet with independent repeat buyers. · [autumngold.app](https://autumngold.app)
-- **[Touchmark](https://github.com/furkan3152/Touchmark_agent)**: security audits for AI agents that hold Stellar keys, with passing results recorded on chain. · [Demo](https://touchmark-stellar.vercel.app)
-- **[Kletia](https://github.com/furkan3152/Kletia)**: turns a plain-language goal into verified, wallet-signed steps across EVM and Solana. · [kletiaai.xyz](https://kletiaai.xyz)
-- **[FheCat](https://github.com/FheCat/FheCat)**: an NFT collection whose DNA is drawn and kept encrypted with Fhenix FHE, with on-chain art and a blind PvP arena scored under FHE. · [fhecat.com](https://fhecat.com)
+- **[Touchmark](https://github.com/furkan3152/Touchmark_agent)**: security audits for AI agents that hold Stellar keys, with passing results recorded on chain. · [touchmark.onrender.com](https://touchmark.onrender.com)
+- **[Kletia](https://github.com/furkan3152/Kletia)**: turns a plain-language goal into verified, wallet-signed steps across EVM and Solana. · [kletiaai.xyz](https://kletiaai.xyz) (temporarily offline, back soon)
+- **[FheCat](https://github.com/FheCat/FheCat)**: an NFT collection whose DNA is drawn and kept encrypted with Fhenix FHE, with on-chain art and a blind PvP arena scored under FHE. · [fhecat.com](https://fhecat.com) (temporarily offline, back soon)
 - **[Lykia](https://github.com/furkan3152/Lykia)**: an agent and stablecoin desk on Arc, where every agent stays inside a rule set it cannot exceed.
 - **[Elyia](https://github.com/furkan3152/Elyia)**: an intent and trading deck for Elysium, HyperEVM and HyperCore.
 - **[HaPaPay](https://github.com/furkan3152/HaPaPay)**: send stablecoins and tokenized stocks to a social handle instead of an address.
 - **[Ringio](https://github.com/furkan3152/ringio)**: a rotating savings circle (*Altın Günü*) on Solana, enforced by the program.
-- **[Splitdev](https://github.com/furkan3152/ponsplit)**: a pump.fun launchpad that splits creator fees between GitHub developers. · [splitdev.app](https://splitdev.app)
+- **[Splitdev](https://github.com/furkan3152/ponsplit)**: a pump.fun launchpad that splits creator fees between GitHub developers. · [splitdev.app](https://splitdev.app) (temporarily offline, back soon)
 
 ### Open source
 
@@ -24,7 +24,7 @@ the open-source infrastructure they depend on. I focus on the parts that move mo
 | [OpenSea SDK](https://github.com/ProjectOpenSea/opensea-sdk/pull/2042) | Reject transactions that are mined but revert instead of reporting them as confirmed | Released in v14.5.0 (co-author) |
 | [Seaport.js](https://github.com/ProjectOpenSea/seaport-js/pull/1100) | Fill one collection offer with a different NFT per unit in a single batch | Merged in #1101 (co-author) |
 | [Seaport.js](https://github.com/ProjectOpenSea/seaport-js/pull/1089) | Check that an offerer can cover all of their orders in a batch | Merged |
-| [Seaport.js](https://github.com/ProjectOpenSea/seaport-js/pull/1069) | Respect `accountAddress` in `createBulkOrders` | Merged in #1069 (co-author) |
+| [Seaport.js](https://github.com/ProjectOpenSea/seaport-js/pull/1068) | Respect `accountAddress` in `createBulkOrders` | Merged in #1069 (co-author) |
 | [Nansen CLI](https://github.com/nansen-ai/nansen-cli/pull/876) | Send the whole SPL balance on `--max` for scaled-UI Token-2022 mints | Merged |
 | [Miden VM](https://github.com/0xMiden/miden-vm/pull/4125) | Fix `miden-format` output that no longer parsed | Merged |
 | [Miden VM](https://github.com/0xMiden/miden-vm/pull/4126) | Keep `miden-format` type bodies within the line limit | Merged |
@@ -43,15 +43,17 @@ the open-source infrastructure they depend on. I focus on the parts that move mo
 | [Seismic Foundry](https://github.com/SeismicSystems/seismic-foundry/pull/235) | Sanitize `eth_createAccessList` requests | In review |
 | [Agent Commerce Kit](https://github.com/agentcommercekit/ack/pull/261) | Apply the resolver timeout to `did:jwks` | In review |
 | [Ink node](https://github.com/inkonchain/node/pull/99) | Fix snapshot download retries | In review |
+| [Antseed](https://github.com/Antseed/antseed/pull/1955) | Keep a buyer's connection alive while a large upload or response is still moving | In review |
 
 #### Bug reports
 
 | Project | Report | Status |
 |---|---|---|
 | [Celo attribution tags](https://github.com/celo-org/attribution-tags/issues/30) | `verifyTx` returns null for tagged transactions sent through a relayer | Confirmed, fixed in `@celo/attribution-tags` 0.6.0 |
-| [Miden VM](https://github.com/0xMiden/miden-vm/issues/4116) | `miden-format` writes signature commas into item comments | Fixed by my PR #4125 |
+| [Miden VM](https://github.com/0xMiden/miden-vm/issues/4116) | `miden-format` writes signature commas into item comments | Fixed by #4125 |
 | [Tempo](https://github.com/tempoxyz/tempo/issues/9529) | `eth_estimateGas` rejects a sponsored request with fees from an unfunded sender | Open, fix linked |
-| [Arc](https://github.com/circlefin/arc-node/issues/519) | Docker setup fails on Linux: `arc-snapshots` cannot write the `$ARC_HOME` bind mount | Open |
+| [Arc](https://github.com/circlefin/arc-node/issues/528) | Validators disconnect honest sentries that relay a transaction from a later-blocklisted address | Open |
+| [Arc](https://github.com/circlefin/arc-node/issues/519) | Docker setup fails on Linux: `arc-snapshots` cannot write the `$ARC_HOME` bind mount | Confirmed, fixed by the Arc team |
 | [Arc](https://github.com/circlefin/arc-node/issues/507) | `db` and `stage` subcommands fail with the default `--datadir` | Confirmed, tracked by the Arc team |
 | [Arc](https://github.com/circlefin/arc-node/issues/501) | Database rollback leaves rows above the certificate tip | Open |
 | [Base](https://github.com/base/base/issues/6392) | `--p2p.discovery.interval 0` crashes peer discovery | Closed as stale |
