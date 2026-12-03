@@ -43,7 +43,7 @@ the open-source infrastructure they depend on. I focus on the parts that move mo
 | [Seismic Foundry](https://github.com/SeismicSystems/seismic-foundry/pull/235) | Sanitize `eth_createAccessList` requests | In review |
 | [Agent Commerce Kit](https://github.com/agentcommercekit/ack/pull/261) | Apply the resolver timeout to `did:jwks` | In review |
 | [Ink node](https://github.com/inkonchain/node/pull/99) | Fix snapshot download retries | In review |
-| [Antseed](https://github.com/Antseed/antseed/pull/1955) | Keep a buyer's connection alive while a large upload or response is still moving | In review |
+| [Antseed](https://github.com/Antseed/antseed/pull/1955) | Keep a buyer's connection alive while a large response is still arriving | In review |
 
 #### Bug reports
 
