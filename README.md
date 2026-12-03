@@ -39,7 +39,7 @@ the open-source infrastructure they depend on. I focus on the parts that move mo
 | [Fhenix CoFHE contracts](https://github.com/FhenixProtocol/cofhe-contracts/pull/180) | Treat an uninitialized handle as zero in `FHE.sol` casts | In review |
 | [Fhenix CoFHE contracts](https://github.com/FhenixProtocol/cofhe-contracts/pull/163) | Enforce security zones in `select` | In review |
 | [Fhenix CoFHE SDK](https://github.com/FhenixProtocol/cofhesdk/pull/529) | Give concurrent `encryptInputs` calls on the mocks their own state | In review |
-| [Arch Wallet Hub](https://github.com/Arch-Network/arch-wallet-hub/pull/195) | Select BTC coins against the fee for the inputs actually used | In review |
+| [Arch Wallet Hub](https://github.com/Arch-Network/arch-wallet-hub/pull/195) | Select BTC coins against the fee for the inputs actually used | Approved |
 | [Seismic Foundry](https://github.com/SeismicSystems/seismic-foundry/pull/235) | Sanitize `eth_createAccessList` requests | In review |
 | [Agent Commerce Kit](https://github.com/agentcommercekit/ack/pull/261) | Apply the resolver timeout to `did:jwks` | In review |
 | [Ink node](https://github.com/inkonchain/node/pull/99) | Fix snapshot download retries | In review |
