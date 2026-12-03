@@ -22,7 +22,7 @@ the open-source infrastructure they depend on. I focus on the parts that move mo
 | [OpenSea SDK](https://github.com/ProjectOpenSea/opensea-sdk/pull/2043) | Reject failed transfers and WETH wrapping instead of resolving | Released in v14.5.1 (co-author) |
 | [OpenSea CLI](https://github.com/ProjectOpenSea/opensea-cli/pull/56) | Show the part of a multi-quantity offer a sale fills in the confirmation summary | Released in v5.5.1 (co-author) |
 | [OpenSea SDK](https://github.com/ProjectOpenSea/opensea-sdk/pull/2042) | Reject transactions that are mined but revert instead of reporting them as confirmed | Released in v14.5.0 (co-author) |
-| [Seaport.js](https://github.com/ProjectOpenSea/seaport-js/pull/1100) | Fill one collection offer with a different NFT per unit in a single batch | Merged in #1101 (co-author) |
+| [Seaport.js](https://github.com/ProjectOpenSea/seaport-js/pull/1100) | Fill one collection offer with a different NFT per unit in a single batch | Released in v5.0.0 (co-author) |
 | [Seaport.js](https://github.com/ProjectOpenSea/seaport-js/pull/1089) | Check that an offerer can cover all of their orders in a batch | Merged |
 | [Seaport.js](https://github.com/ProjectOpenSea/seaport-js/pull/1068) | Respect `accountAddress` in `createBulkOrders` | Merged in #1069 (co-author) |
 | [Nansen CLI](https://github.com/nansen-ai/nansen-cli/pull/876) | Send the whole SPL balance on `--max` for scaled-UI Token-2022 mints | Merged |
@@ -52,7 +52,7 @@ the open-source infrastructure they depend on. I focus on the parts that move mo
 | [Celo attribution tags](https://github.com/celo-org/attribution-tags/issues/30) | `verifyTx` returns null for tagged transactions sent through a relayer | Confirmed, fixed in `@celo/attribution-tags` 0.6.0 |
 | [Miden VM](https://github.com/0xMiden/miden-vm/issues/4116) | `miden-format` writes signature commas into item comments | Fixed by #4125 |
 | [Tempo](https://github.com/tempoxyz/tempo/issues/9529) | `eth_estimateGas` rejects a sponsored request with fees from an unfunded sender | Open, fix linked |
-| [Arc](https://github.com/circlefin/arc-node/issues/528) | Validators disconnect honest sentries that relay a transaction from a later-blocklisted address | Open |
+| [Arc](https://github.com/circlefin/arc-node/issues/528) | Validators disconnect honest sentries that relay a transaction from a later-blocklisted address | Confirmed, fixed by the Arc team |
 | [Arc](https://github.com/circlefin/arc-node/issues/519) | Docker setup fails on Linux: `arc-snapshots` cannot write the `$ARC_HOME` bind mount | Confirmed, fixed by the Arc team |
 | [Arc](https://github.com/circlefin/arc-node/issues/507) | `db` and `stage` subcommands fail with the default `--datadir` | Confirmed, tracked by the Arc team |
 | [Arc](https://github.com/circlefin/arc-node/issues/501) | Database rollback leaves rows above the certificate tip | Open |
