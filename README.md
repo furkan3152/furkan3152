@@ -19,6 +19,8 @@ the open-source infrastructure they depend on. I focus on the parts that move mo
 
 | Project | Contribution | Status |
 |---|---|---|
+| [Fhenix CoFHE contracts](https://github.com/FhenixProtocol/cofhe-contracts/pull/163) | Enforce security zones in `select` | Ported and merged by the Fhenix team in [#204](https://github.com/FhenixProtocol/cofhe-contracts/pull/204) |
+| [Antseed](https://github.com/Antseed/antseed/pull/1955) | Keep a buyer's connection alive while a large response is still arriving | Released in CLI v0.1.274 |
 | [OpenSea SDK](https://github.com/ProjectOpenSea/opensea-sdk/pull/2043) | Reject failed transfers and WETH wrapping instead of resolving | Released in v14.5.1 (co-author) |
 | [OpenSea CLI](https://github.com/ProjectOpenSea/opensea-cli/pull/56) | Show the part of a multi-quantity offer a sale fills in the confirmation summary | Released in v5.5.1 (co-author) |
 | [OpenSea SDK](https://github.com/ProjectOpenSea/opensea-sdk/pull/2042) | Reject transactions that are mined but revert instead of reporting them as confirmed | Released in v14.5.0 (co-author) |
@@ -37,13 +39,11 @@ the open-source infrastructure they depend on. I focus on the parts that move mo
 | [OpenZeppelin](https://github.com/OpenZeppelin/stellar-contracts/pull/963) | Reject invalid `live_until_ledger` in confidential token allowances | Merged |
 | [Tempo](https://github.com/tempoxyz/tempo/pull/8825) | Faster prewarm invalidation (16k txs: 4.9 s → 5.5 ms) | Merged |
 | [Fhenix CoFHE contracts](https://github.com/FhenixProtocol/cofhe-contracts/pull/180) | Treat an uninitialized handle as zero in `FHE.sol` casts | In review |
-| [Fhenix CoFHE contracts](https://github.com/FhenixProtocol/cofhe-contracts/pull/163) | Enforce security zones in `select` | In review |
 | [Fhenix CoFHE SDK](https://github.com/FhenixProtocol/cofhesdk/pull/529) | Give concurrent `encryptInputs` calls on the mocks their own state | In review |
 | [Arch Wallet Hub](https://github.com/Arch-Network/arch-wallet-hub/pull/195) | Select BTC coins against the fee for the inputs actually used | Approved |
 | [Seismic Foundry](https://github.com/SeismicSystems/seismic-foundry/pull/235) | Sanitize `eth_createAccessList` requests | In review |
 | [Agent Commerce Kit](https://github.com/agentcommercekit/ack/pull/261) | Apply the resolver timeout to `did:jwks` | In review |
 | [Ink node](https://github.com/inkonchain/node/pull/99) | Fix snapshot download retries | In review |
-| [Antseed](https://github.com/Antseed/antseed/pull/1955) | Keep a buyer's connection alive while a large response is still arriving | In review |
 
 #### Bug reports
 
