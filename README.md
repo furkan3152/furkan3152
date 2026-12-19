@@ -27,6 +27,7 @@ the open-source infrastructure they depend on. I focus on the parts that move mo
 | [Seaport.js](https://github.com/ProjectOpenSea/seaport-js/pull/1100) | Fill one collection offer with a different NFT per unit in a single batch | Released in v5.0.0 (co-author) |
 | [Seaport.js](https://github.com/ProjectOpenSea/seaport-js/pull/1089) | Check that an offerer can cover all of their orders in a batch | Merged |
 | [Seaport.js](https://github.com/ProjectOpenSea/seaport-js/pull/1068) | Respect `accountAddress` in `createBulkOrders` | Merged in #1069 (co-author) |
+| [Miden VM](https://github.com/0xMiden/miden-vm/pull/4342) | Order debugger events by event ID so sorting stays consistent with equality | Merged |
 | [Nansen CLI](https://github.com/nansen-ai/nansen-cli/pull/876) | Send the whole SPL balance on `--max` for scaled-UI Token-2022 mints | Merged |
 | [Miden VM](https://github.com/0xMiden/miden-vm/pull/4125) | Fix `miden-format` output that no longer parsed | Merged |
 | [Miden VM](https://github.com/0xMiden/miden-vm/pull/4126) | Keep `miden-format` type bodies within the line limit | Merged |
