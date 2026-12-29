@@ -1,12 +1,16 @@
 ## Hi, I'm Furkan
 
-I build on-chain products in TypeScript, Rust and Solidity across Stellar, Solana and EVM chains, and fix bugs in
+I build on-chain products in TypeScript, Rust and Solidity across Stellar, Solana, Bittensor and EVM chains, and fix bugs in
 the open-source infrastructure they depend on. I focus on the parts that move money: signing flows and contract checks.
 
 ### Projects
 
-- **[Autumn](https://github.com/furkan3152/AUtumn)**: buys a little tokenized gold every day or week from a passkey wallet, through an agent whose limits are stored on chain. Live on Celo mainnet with independent repeat buyers. · [autumngold.app](https://autumngold.app)
-- **[Touchmark](https://github.com/furkan3152/Touchmark_agent)**: security audits for AI agents that hold Stellar keys, with passing results recorded on chain. · [touchmark.onrender.com](https://touchmark.onrender.com)
+- **[Bondfire](https://github.com/furkan3152/bondfire)**: saves in US Treasuries every week with a bot whose key can only buy, while only the owner can withdraw, with two post-quantum signatures. Live on Stellar mainnet, not audited yet. · [usebondfire.app](https://usebondfire.app)
+- **[Last Ping](https://github.com/furkan3152/last-ping)**: a Bittensor subnet where miners compete to predict where a drifting ocean buoy goes after its last signal, scored every night against the real sea. Running on testnet. · [lastping.org](https://lastping.org)
+- **[Overcoat](https://github.com/furkan3152/hornbill)**: refills a small spending wallet out of a shared privacy pool on BNB Chain, so it does not point back to your savings. Demo with play money. · [hornbill.onrender.com](https://hornbill.onrender.com)
+- **[Inkling](https://github.com/furkan3152/Inkling)**: gives an AI agent real Ethereum transactions, thefts among them, and shows from its traces why it would sign or refuse. · [play it](https://inkling-wmxj.onrender.com)
+- **[Autumn](https://github.com/furkan3152/AUtumn)**: buys a little tokenized gold every day or week from a passkey wallet, through an agent whose limits are stored on chain. Deployed on Celo mainnet, with independent repeat buyers. · [autumngold.app](https://autumngold.app) (temporarily offline, back soon)
+- **[Touchmark](https://github.com/furkan3152/Touchmark_agent)**: security audits for AI agents that hold Stellar keys, with passing results recorded on chain. · [touchmark.onrender.com](https://touchmark.onrender.com) (temporarily offline, back soon)
 - **[Kletia](https://github.com/furkan3152/Kletia)**: turns a plain-language goal into verified, wallet-signed steps across EVM and Solana. · [kletiaai.xyz](https://kletiaai.xyz) (temporarily offline, back soon)
 - **[FheCat](https://github.com/FheCat/FheCat)**: an NFT collection whose DNA is drawn and kept encrypted with Fhenix FHE, with on-chain art and a blind PvP arena scored under FHE. · [fhecat.com](https://fhecat.com) (temporarily offline, back soon)
 - **[Lykia](https://github.com/furkan3152/Lykia)**: an agent and stablecoin desk on Arc, where every agent stays inside a rule set it cannot exceed.
@@ -56,7 +60,7 @@ the open-source infrastructure they depend on. I focus on the parts that move mo
 | [Arc](https://github.com/circlefin/arc-node/issues/528) | Validators disconnect honest sentries that relay a transaction from a later-blocklisted address | Confirmed, fixed by the Arc team |
 | [Arc](https://github.com/circlefin/arc-node/issues/519) | Docker setup fails on Linux: `arc-snapshots` cannot write the `$ARC_HOME` bind mount | Confirmed, fixed by the Arc team |
 | [Arc](https://github.com/circlefin/arc-node/issues/507) | `db` and `stage` subcommands fail with the default `--datadir` | Confirmed, tracked by the Arc team |
-| [Arc](https://github.com/circlefin/arc-node/issues/501) | Database rollback leaves rows above the certificate tip | Open |
+| [Arc](https://github.com/circlefin/arc-node/issues/501) | Database rollback leaves rows above the certificate tip | Confirmed, fixed by the Arc team in v0.9.0 |
 | [Base](https://github.com/base/base/issues/6392) | `--p2p.discovery.interval 0` crashes peer discovery | Closed as stale |
 
 ### Stack
